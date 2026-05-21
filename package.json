@@ -1,0 +1,14 @@
+{
+  "name": "ipad-portfolio-simple",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "cloudinary": "^2.5.1"
+  },
+  "devDependencies": {
+    "vercel": "^39.1.1"
+  }
+}
